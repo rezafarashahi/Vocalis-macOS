@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Microphone access (required to record audio). -->
+    <key>com.apple.security.device.audio-input</key>
+    <true/>
+
+    <!--
+      App Sandbox is intentionally DISABLED for this local/developer build so
+      that auto-paste (a synthetic Cmd+V posted via the Accessibility API to
+      other apps) works reliably. A sandboxed app generally cannot post events
+      into other applications.
+
+      To ship a sandboxed build (e.g. for the Mac App Store), set
+      com.apple.security.app-sandbox to <true/>. Note that auto-paste will then
+      require an alternative approach and additional entitlements.
+    -->
+    <key>com.apple.security.app-sandbox</key>
+    <false/>
+</dict>
+</plist>
